@@ -15,12 +15,8 @@ from nltk.stem import (
 )
 
 
-# Download required NLTK data
-# nltk.download("wordnet")
-# nltk.download("omw-1.4")
 
-
-class TextCleaner:
+class TextNormalizer:
 
     def __init__(self, data):
         self.data = data
@@ -130,18 +126,21 @@ class TextCleaner:
         )
 
     
-    def get_cleaned_text(self, normalization="none"):
-
-        self.lowercase()
-        self.remove_urls()
+    def final_cleaned_text(self, normalization="none"):
         self.remove_html_tags()
-        self.remove_emojis()
+        self.remove_urls()
+        self.lowercase()
         self.expand_contractions()
-        self.remove_special_characters()
-        self.remove_extra_spaces()
-        self.remove_duplicate_sentences()
+        self.remove_emojis()
         self.correct_spelling()
         self.remove_punctuation()
+        self.remove_extra_spaces()
+        self.remove_duplicate_sentences()
+        # self.remove_special_characters()
+        
+        
+        
+        
 
         # Apply selected normalization
         if normalization == "stemming":
@@ -178,12 +177,12 @@ Chatbots + MCP(Model Context protocol)
 Visit https://google.com and www.youtube.com
 WHY IS IT USED?
 
-<html>    hi hello <\html>'''
+<html>    hi hello </ html>'''
 
 # Create object
-obj = TextCleaner(data)
+obj = TextNormalizer(data)
 
 # Get final cleaned text
-result = obj.get_cleaned_text(normalization="none")
+result = obj.final_cleaned_text(normalization="none")
 
 print(result)

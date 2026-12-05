@@ -1,0 +1,12 @@
+1. Text Extraction
+2. Remove HTML tags
+3. Remove URLs
+4. Lowercase
+5. Expand contractions
+6. Remove Emojis
+7. Correct spelling
+8. Remove Punctuations
+9. Remove extra whitespace
+10.Remove duplicate content
+11.Tokenization (converts text into tokens)
+12.Lemmatization / Stemming (we dont use Stemmingfor real-time projects)
