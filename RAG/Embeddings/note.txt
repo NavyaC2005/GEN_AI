@@ -1,0 +1,20 @@
+RAG(Retrieval Augmented Generation)
+😒😒😒😒😒😒😒😒😒😒😒😒😒😒
+
+WHAT is RAG?
+
+RAG IS A                   TECHNIQUE THAT RETREIVES  THE RELEVENT INFORMATION FROM THE EXTERNAL SOURCE AND USED TO GENERATE INFORMATION ACCURATE,
+CONTEXT BASED BY USING LLM.
+
+ 
+WHY IS RAG USED?
+
+Chatbots
+Chatbots + AI Agents
+Chatbots + MCP(Model Context protocol)
+
+
+Visit https://google.com and www.youtube.com
+WHY IS IT USED?
+
+<html>    hi hello <\html>
