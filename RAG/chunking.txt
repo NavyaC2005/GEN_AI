@@ -1,0 +1,81 @@
+Chunking 
+
+What is chunking ?
+It converts or splits the document into small parts(chunks)
+
+Why it is required and can we take the entire content ?
+    No, if we take entire context(document),during retreival we wont be getting relevant chunks.
+
+Chunking helps to retreive the correct chunks
+
+Chunking techniques:
+
+    (1) Fixed size chunking
+    (2) Chunk overlap chunking
+    (3) Sentence based chunking
+    (4) Paragraph based chunking
+    (5) Recursive chunking
+    (6) Semantic chunking
+    (7) Document structured chunking
+    (8) Agent - LLM based chunking
+
+
+(1) Fixed size chunking -  bcoz chunk size is fixed
+
+    context = Stemming is a NLP technique that reduces words to their base or root form by removing prefixes or suffixes.
+
+    chunk_size = 20 (each chunks will have 10 characters)
+
+    chunk 1 :Stemming is a NLP te
+    chunk 2 :chnique that reduces
+    chunk 3 : words to their base
+    chunk 4 : or root form by rem
+    ...... 
+
+    Drawbacks of fixed size chunking
+    - Breaks the words
+    - No relation between chunks
+
+
+
+(2) Sliding Window(chunk overlap) chunking
+
+    chunk_size  100
+
+    overlap = it should be 20 - 25% of the chunk_size
+
+    if chunk_size = 100,then overlap should be 20 -25
+
+
+
+    context = It converts or splits the document into small parts(chunks).
+              why it is required and can we take the entire context ?
+              No, if we take entire context(document),
+              during retreival we wont be getting relevant chunks.
+
+    chunk_size = 50
+    chunk 1 => It converts or splits the document into small part
+    chunk 2 => small parts(chunks).
+                why it is required and can we
+    chunk 3 => and can we take the entire context ?
+              No, if we take
+
+
+(3) Sentence based chunking
+
+(4) Paragraph based chunking
+
+(5) Recursive chunking
+
+    it splits according to the order of seperators
+    if number of characters in the first chunk is 
+        less than the chunk size,then it is VALID.
+    If it is greater ,then split with the next seperator,
+    AND check again.
+
+Which methods are used in RAG architecture ?
+    Chunk overlap chunking
+    Recursive chunking 
+
+why ?
+it preserves the word meaning
