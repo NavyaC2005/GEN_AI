@@ -31,17 +31,18 @@ class TextNormalizer:
         self.data = re.sub(r"\s+", " ", self.data).strip()
 
     
-    def remove_urls(self):
-        self.data = re.sub(
-            r"https?://\S+|www\.\S+",
-            "",
-            self.data
-        )
+   
 
     
     def remove_html_tags(self):
         self.data = re.sub(r"<[^>]+>", " ", self.data)
 
+    def remove_urls(self):
+        self.data = re.sub(
+                r"https?://\S+|www\.\S+",
+                "",
+                self.data
+            )
     
     def remove_special_characters(self):
         self.data = re.sub(r"[^a-zA-Z0-9 .]", "", self.data)
