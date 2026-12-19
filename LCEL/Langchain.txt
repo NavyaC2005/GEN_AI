@@ -1,0 +1,12 @@
+LCEL - Langchain Expression Language
+
+LCEL helps us connect prompts, LLMs, and output parsers into a single chain
+
+    1. Prompt Template – Creates instructions for the LLM.
+    2. LLM – Generates the response.
+    3. Output Parser – Converts the response into a usable format.
+
+These steps performs one after another sequentially:
+It combines with the help of pipe operator(|)
+
+    LCEL_chain = prompt | LLM | parser
